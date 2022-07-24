@@ -8,4 +8,6 @@ For more information, visit https://www.moddb.com/mods/cylearun
 
 ## About this repository
 
-This repository contains a new client/launcher for Cylearun, including game launching, PvP matching, user system, etc. 
+This repository contains a new client/launcher for Cylearun, including game launching, PvP matching, user system, etc.
+
+Currently, the main developer [@kaixa](https://github.com/Woodykaixa) is busy on his job. If you want to contribute to this project, please [contact kaixa](mailto:690750353@qq.com).
