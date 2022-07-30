@@ -1,1 +1,1 @@
-# 所有的 Wiki 均已被移动到[飞书云文档](https://star-forge.feishu.cn/drive/folder/fldcnOI7ArLVI7f9TaIo5VHgrwh)
+## 所有的 Wiki 均已被移动到[飞书云文档](https://star-forge.feishu.cn/wiki/space/7125849612685934595)
